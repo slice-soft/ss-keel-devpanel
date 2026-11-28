@@ -109,15 +109,18 @@ log.Info("user fetched: %s", userID)
 
 ## Addon integration
 
-Any addon implementing `contracts.Debuggable` can self-register:
+Any addon implementing `contracts.Debuggable` streams its events once it is
+registered with the panel. `setupDevPanel` returns the panel; pass it to each
+addon in `cmd/main.go`:
 
 ```go
-func (a *MyAddon) Register(app *keel.App) error {
-    if panel, ok := app.GetAddon("devpanel").(contracts.PanelRegistry); ok {
-        panel.RegisterAddon(a)
-    }
-    return nil
-}
+// cmd/main.go — pass the panel returned by setupDevPanel to each addon
+db := setupGorm(app, appLogger)
+panel := setupDevPanel(app)
+db.RegisterWithPanel(panel)            // or panel.RegisterAddon(anyDebuggable)
+
+otelProvider := setupOtel(app, appLogger)
+otelProvider.RegisterWithPanel(panel)
 ```
 
 Addons that also implement `contracts.Manifestable` expose version, capabilities, resources, and env vars on the Config page.
