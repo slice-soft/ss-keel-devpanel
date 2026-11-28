@@ -11,12 +11,11 @@ import (
 // DevPanel is the observability addon for Keel applications.
 // It implements contracts.Addon, contracts.PanelRegistry and contracts.Manifestable.
 //
-// Debuggable addons register themselves by calling RegisterAddon during their
-// own Register step:
+// Debuggable addons are registered from cmd/main.go with the panel returned
+// by setupDevPanel:
 //
-//	if panel, ok := app.GetAddon("devpanel").(contracts.PanelRegistry); ok {
-//	    panel.RegisterAddon(myAddon)
-//	}
+//	panel := setupDevPanel(app)
+//	panel.RegisterAddon(myAddon) // or myAddon.RegisterWithPanel(panel)
 type DevPanel struct {
 	cfg      Config
 	mu       sync.RWMutex
