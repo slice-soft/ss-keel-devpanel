@@ -2,6 +2,8 @@ package devpanel
 
 import (
 	"context"
+	"fmt"
+	"os"
 	"sync"
 
 	"github.com/gofiber/fiber/v2"
@@ -39,6 +41,10 @@ var (
 // New creates a new DevPanel with the given configuration.
 func New(cfg Config) *DevPanel {
 	cfg.setDefaults()
+	if cfg.productionWithoutSecret() {
+		cfg.Enabled = false
+		fmt.Fprintln(os.Stderr, "[KEEL] devpanel disabled: app.env=production and panel.secret is empty. Set panel.secret to enable it in production.")
+	}
 	ctx, cancel := context.WithCancel(context.Background())
 	return &DevPanel{
 		cfg:      cfg,

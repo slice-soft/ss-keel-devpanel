@@ -22,6 +22,9 @@ func (p *DevPanel) RequestMiddleware() fiber.Handler {
 	p.requests = buf
 
 	return func(c *fiber.Ctx) error {
+		if !p.cfg.Enabled {
+			return c.Next()
+		}
 		path := c.Path()
 
 		// Skip panel's own routes and the parent group prefix (Fiber generates

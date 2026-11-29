@@ -7,8 +7,8 @@ import (
 	"testing"
 
 	"github.com/gofiber/fiber/v2"
-	"github.com/slice-soft/ss-keel-devpanel/devpanel"
 	keelcore "github.com/slice-soft/ss-keel-core/core"
+	"github.com/slice-soft/ss-keel-devpanel/devpanel"
 )
 
 // --- ring buffer tests ---

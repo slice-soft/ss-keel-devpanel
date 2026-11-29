@@ -27,7 +27,7 @@ func newFullMock(id, label string) *fullMock {
 
 func (m *fullMock) PanelID() string                          { return m.id }
 func (m *fullMock) PanelLabel() string                       { return m.label }
-func (m *fullMock) PanelEvents() <-chan contracts.PanelEvent  { return m.ch }
+func (m *fullMock) PanelEvents() <-chan contracts.PanelEvent { return m.ch }
 func (m *fullMock) Manifest() contracts.AddonManifest {
 	return contracts.AddonManifest{
 		ID:           m.id,
