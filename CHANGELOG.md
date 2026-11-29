@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.13.0](https://github.com/slice-soft/ss-keel-devpanel/compare/v1.12.0...v1.13.0) (2026-11-29)
+
+
+### Features
+
+* stay disabled in production without a secret ([#36](https://github.com/slice-soft/ss-keel-devpanel/issues/36)) ([7f2082a](https://github.com/slice-soft/ss-keel-devpanel/commit/7f2082a514f5ce54d1932d7bb2ef183254f6487a))
+
+
+### Bug Fixes
+
+* stay disabled in production without a secret ([7f2082a](https://github.com/slice-soft/ss-keel-devpanel/commit/7f2082a514f5ce54d1932d7bb2ef183254f6487a))
+
 ## [1.12.0](https://github.com/slice-soft/ss-keel-devpanel/compare/v1.11.1...v1.12.0) (2026-05-08)
 
 
