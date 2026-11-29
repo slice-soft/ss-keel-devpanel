@@ -102,10 +102,14 @@ func (l *PanelLogger) log(level LogLevel, format string, args ...interface{}) {
 	}
 }
 
-func (l *PanelLogger) Debug(format string, args ...interface{}) { l.log(LogLevelDebug, format, args...) }
-func (l *PanelLogger) Info(format string, args ...interface{})  { l.log(LogLevelInfo, format, args...) }
-func (l *PanelLogger) Warn(format string, args ...interface{})  { l.log(LogLevelWarn, format, args...) }
-func (l *PanelLogger) Error(format string, args ...interface{}) { l.log(LogLevelError, format, args...) }
+func (l *PanelLogger) Debug(format string, args ...interface{}) {
+	l.log(LogLevelDebug, format, args...)
+}
+func (l *PanelLogger) Info(format string, args ...interface{}) { l.log(LogLevelInfo, format, args...) }
+func (l *PanelLogger) Warn(format string, args ...interface{}) { l.log(LogLevelWarn, format, args...) }
+func (l *PanelLogger) Error(format string, args ...interface{}) {
+	l.log(LogLevelError, format, args...)
+}
 
 // panelTee fans every log call out to both an app logger and the panel buffer.
 // Error writes the panel entry first so it is captured before the app logger

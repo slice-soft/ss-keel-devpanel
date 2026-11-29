@@ -148,6 +148,7 @@ Env vars declared in the panel's own manifest:
 ## Security
 
 - **Always set `Enabled: false` in production** unless you intend to expose the panel.
+- With `app.env=production` and no `panel.secret`, the panel turns itself off at startup (routes answer 404 and no requests are captured), even when `panel.enabled=true`. Set a secret to run it in production on purpose.
 - Use `Secret` with a strong random token and HTTPS when exposing the panel.
 - `GlobalGuard()` provides an extra layer at the app middleware level (defence in depth).
 - Secret env var values are automatically redacted (`••••••••`) on the Config page.

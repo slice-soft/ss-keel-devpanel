@@ -135,8 +135,8 @@ type e2eAddon struct {
 	ch    chan contracts.PanelEvent
 }
 
-func (a *e2eAddon) PanelID() string                         { return a.id }
-func (a *e2eAddon) PanelLabel() string                      { return a.label }
+func (a *e2eAddon) PanelID() string                          { return a.id }
+func (a *e2eAddon) PanelLabel() string                       { return a.label }
 func (a *e2eAddon) PanelEvents() <-chan contracts.PanelEvent { return a.ch }
 func (a *e2eAddon) Manifest() contracts.AddonManifest {
 	return contracts.AddonManifest{
