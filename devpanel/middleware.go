@@ -44,7 +44,8 @@ func (p *DevPanel) RequestMiddleware() fiber.Handler {
 		err := c.Next()
 		latency := time.Since(start)
 
-		requestID := c.Get("X-Request-ID")
+		// The entry outlives the request: copy what points into Fiber's buffers.
+		requestID := strings.Clone(c.Get("X-Request-ID"))
 		if requestID == "" {
 			requestID = uuid.New().String()
 		}
@@ -52,8 +53,8 @@ func (p *DevPanel) RequestMiddleware() fiber.Handler {
 		buf.push(RequestEntry{
 			ID:        uuid.New().String(),
 			Timestamp: start,
-			Method:    c.Method(),
-			Path:      path,
+			Method:    strings.Clone(c.Method()),
+			Path:      strings.Clone(path),
 			Status:    resolveStatus(c, err),
 			Latency:   latency,
 			RequestID: requestID,
