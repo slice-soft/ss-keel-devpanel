@@ -38,7 +38,7 @@ keel add devpanel
 The CLI will:
 - Add `ss-keel-devpanel` to your Go module
 - Create `cmd/setup_devpanel.go` with the initialization function
-- Inject one line into `cmd/main.go` before your modules are registered
+- Inject the setup into `cmd/main.go` right after `app := core.New(...)` (keel CLI v1.28.0 or later), so the request log sees every route, including the ones other addons register (OAuth login and callback)
 - Add `KEEL_PANEL_ENABLED`, `KEEL_PANEL_SECRET`, and `KEEL_PANEL_PATH` to `.env`
 
 Or manually:
