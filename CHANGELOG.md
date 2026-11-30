@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.1](https://github.com/slice-soft/ss-keel-devpanel/compare/v1.13.0...v1.13.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* copy request values kept in the request log ([#38](https://github.com/slice-soft/ss-keel-devpanel/issues/38)) ([4bdd71a](https://github.com/slice-soft/ss-keel-devpanel/commit/4bdd71a755ecaa000f324e5db09ae5b4998fc229))
+
 ## [1.13.0](https://github.com/slice-soft/ss-keel-devpanel/compare/v1.12.0...v1.13.0) (2026-11-29)
 
 
