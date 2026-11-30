@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.1](https://github.com/slice-soft/ss-keel-devpanel/compare/v1.14.0...v1.14.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* set up DevPanel right after core.New so the request log sees every route ([#42](https://github.com/slice-soft/ss-keel-devpanel/issues/42)) ([baea2ab](https://github.com/slice-soft/ss-keel-devpanel/commit/baea2ab2c73fa95692405f0594534fcdc93bb4ed))
+
 ## [1.14.0](https://github.com/slice-soft/ss-keel-devpanel/compare/v1.13.1...v1.14.0) (2026-11-30)
 
 
