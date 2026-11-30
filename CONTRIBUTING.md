@@ -8,7 +8,7 @@ This document covers only what is specific to this repository.
 
 ## Requirements
 
-- Go 1.25+
+- Go 1.26+
 - Git
 - [`templ`](https://templ.guide) CLI (for template changes)
 
