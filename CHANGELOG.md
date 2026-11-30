@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.0](https://github.com/slice-soft/ss-keel-devpanel/compare/v1.13.1...v1.14.0) (2026-11-30)
+
+
+### Features
+
+* require Go 1.26 ([#40](https://github.com/slice-soft/ss-keel-devpanel/issues/40)) ([31daa20](https://github.com/slice-soft/ss-keel-devpanel/commit/31daa206f0462d8e5c940f53fd5cf4baa9ecc2ad))
+
 ## [1.13.1](https://github.com/slice-soft/ss-keel-devpanel/compare/v1.13.0...v1.13.1) (2026-11-30)
 
 
