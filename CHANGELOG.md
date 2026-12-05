@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.2](https://github.com/slice-soft/ss-keel-devpanel/compare/v1.14.1...v1.14.2) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** require ss-keel-core v0.17.0 ([#44](https://github.com/slice-soft/ss-keel-devpanel/issues/44)) ([2b7c1ce](https://github.com/slice-soft/ss-keel-devpanel/commit/2b7c1ce3f6055a7f0c5c79221048011a762e4ea8))
+
 ## [1.14.1](https://github.com/slice-soft/ss-keel-devpanel/compare/v1.14.0...v1.14.1) (2026-11-30)
 
 
